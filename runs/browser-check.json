@@ -1,0 +1,170 @@
+{
+  "iteration": 0,
+  "url": "https://hark-media-prod.s3.us-west-2.amazonaws.com/sessions/cb9a1b69-4806-4ac4-b1c9-6ac57da8b946/artifacts/7df2e1f7-248/website/index.html?X-Amz-Algorithm=AWS4-HMAC-SHA256\u0026X-Amz-Checksum-Mode=ENABLED\u0026X-Amz-Credential=ASIAYDK6IPIWZJZT7LWP%2F20261231%2Fus-west-2%2Fs3%2Faws4_request\u0026X-Amz-Date=20261231T083411Z\u0026X-Amz-Expires=900\u0026X-Amz-Security-Token=IQoJb3JpZ2luX2VjEDgaCXVzLXdlc3QtMiJGMEQCIHVW4E0iTBKzrQh%2Bl44wJl4kBMP4q4%2B80Ltp5mhd6I%2FAAiAC0uShjp4krL3R61f7v2ATRNJAmqVG888lsiY3z%2F2hJSrzBAgBEAAaDDU1NjkzMjgyMzU5NyIMGlN05kKDKU%2BgBVz3KtAEK4bcbArQ6s4LWS2%2FSrJQPdx8HV0ehvCOCMqYoH6FB81cXfdijRP4gdruCrRy0W6vQsvdm2aDFF9a1xCeGXCckK2md9R78xz6hl1Pm1OBnjl6h4fRDmFSw694josLiOnHlsRVp6oqb8Qs8PVXhBEX6ymTzx2B49dYvnx0fbN5A9%2FW875EIp84lqaVI2YVh4OYOtbaSoVWbLe3WVy61yh6TuvbMr%2Fl73ggGLyclRtQCD1y6JDFMoNbuj2HVKOkwsZXQymWdTLeBYQ9nJHjoIp7fcgYkcVCt1YCtai6yyyxbtY1XU%2FV8lGwHvJXgSc89noDvvvbTYIUT2d7jxXMKCxxJaBuHVpWFLrakKDUBbV0Wcsx9lgY36FrRzs0%2BbWG84B28smOj1ChxhGWUASzh3y8uw%2Bu09%2B4jOAMTkmzcgGnOaf2o22yfgAiJR6XPNCPemBXCaOGI7FuEejxz67LZBZmJLRu7d9hy6fRbrom%2FtkOdaJJORg0KEu99n5yrQ3RP6xYDtlGdJJqr8t6U7f%2FdMa9Qr1cHWBkzsfnMTJ54ycD8ZkQKIxU5xr16GOuctVRooD1uVXb6K94WpvQb7qB567wYE18KpNqQBfmdDrufnneyOn1x%2BoyCcKHK5VZ2SFG0s3jijFEn0oRkesvFTQaBnBjBTMt5zKiuDxeAg%2FRyAynHFiEYadHJW0zMMY6eeaMiTCJl8jhFsBDpAfNEoovSHbdfM4Y7CiIk25pqehn6Mv4gMBUDQR5dLFKBGP1xfGRSaofb7JlEjAyfFE%2B3IPBGg80bTDnl9jZBjqZAbpe0Oy82%2FMEglHVqpxxximw8UG5NmWVzXjaAHxk5%2ByzaQjIClf5NP9qN7GJcqkQJ5V6K9lF%2BvzKjWsz3%2B%2FL8WkSDaXwFdkYw5spzHn4gI7Qk4KF6nNicQJXzUISTXZ1vo%2BV31w8%2Fuc5hMcnxEUNX07R%2BKNEOUPQatXTGwrL08YtS%2BbI6N3bTh686%2F%2FH3OC8QoP%2BKFla9nCmcw%3D%3D\u0026X-Amz-SignedHeaders=host\u0026x-id=GetObject\u0026X-Amz-Signature=0a331cc71190b1f0c4d61ac49bef1ad39018f5027df1c32a50d3f87a27eeb057",
+  "viewports": [
+    {
+      "width": 375,
+      "height": 667,
+      "tiny_tap_targets": [
+        {
+          "selector": "#cEmail",
+          "text": "hello@deviquesnap.com",
+          "width": 335,
+          "height": 29
+        },
+        {
+          "selector": "#cPhone",
+          "text": "+91 98765 43210",
+          "width": 335,
+          "height": 29
+        },
+        {
+          "selector": "div.x-foot__row \u003e ul.x-foot__links \u003e li \u003e a",
+          "text": "FAQ",
+          "width": 30,
+          "height": 44
+        }
+      ],
+      "low_contrast": [
+        {
+          "selector": "body \u003e div.page \u003e div.x-site \u003e div.x-ring",
+          "text": "VIEW",
+          "ratio": 1,
+          "fg": "#0a0a0a",
+          "bg": "#0a0a0a",
+          "required": 4.5
+        },
+        {
+          "selector": "main \u003e div.x-marquee \u003e div.x-marquee__track \u003e span.is-o",
+          "text": "Fashion",
+          "ratio": 1,
+          "fg": "#0a0a0a",
+          "bg": "#0a0a0a",
+          "required": 3
+        },
+        {
+          "selector": "div.x-wrap.x-contact \u003e div.x-form \u003e div.x-field \u003e label",
+          "text": "Name",
+          "ratio": 1.17,
+          "fg": "#f3ece1",
+          "bg": "#ffffff",
+          "required": 4.5
+        },
+        {
+          "selector": "div.x-wrap.x-contact \u003e div.x-form \u003e div.x-field.x-field--full \u003e label",
+          "text": "Shoot type",
+          "ratio": 1.17,
+          "fg": "#f3ece1",
+          "bg": "#ffffff",
+          "required": 4.5
+        },
+        {
+          "selector": "#fMsg",
+          "text": "Opens WhatsApp with your details filled ",
+          "ratio": 1.17,
+          "fg": "#f3ece1",
+          "bg": "#ffffff",
+          "required": 4.5
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "buttons_skipped": true,
+      "broken_images": [
+        {
+          "src": "(empty)"
+        }
+      ],
+      "low_contrast": [
+        {
+          "selector": "body \u003e div.page \u003e div.x-site \u003e div.x-ring",
+          "text": "VIEW",
+          "ratio": 1,
+          "fg": "#0a0a0a",
+          "bg": "#0a0a0a",
+          "required": 4.5
+        },
+        {
+          "selector": "main \u003e div.x-marquee \u003e div.x-marquee__track \u003e span.is-o",
+          "text": "Fashion",
+          "ratio": 1,
+          "fg": "#0a0a0a",
+          "bg": "#0a0a0a",
+          "required": 3
+        },
+        {
+          "selector": "div.x-wrap.x-contact \u003e div.x-form \u003e div.x-field \u003e label",
+          "text": "Name",
+          "ratio": 1.17,
+          "fg": "#f3ece1",
+          "bg": "#ffffff",
+          "required": 4.5
+        },
+        {
+          "selector": "div.x-wrap.x-contact \u003e div.x-form \u003e div.x-field.x-field--full \u003e label",
+          "text": "Shoot type",
+          "ratio": 1.17,
+          "fg": "#f3ece1",
+          "bg": "#ffffff",
+          "required": 4.5
+        },
+        {
+          "selector": "#fMsg",
+          "text": "Opens WhatsApp with your details filled ",
+          "ratio": 1.17,
+          "fg": "#f3ece1",
+          "bg": "#ffffff",
+          "required": 4.5
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "low_contrast": [
+        {
+          "selector": "body \u003e div.page \u003e div.x-site \u003e div.x-ring",
+          "text": "VIEW",
+          "ratio": 1,
+          "fg": "#0a0a0a",
+          "bg": "#0a0a0a",
+          "required": 4.5
+        },
+        {
+          "selector": "main \u003e div.x-marquee \u003e div.x-marquee__track \u003e span.is-o",
+          "text": "Fashion",
+          "ratio": 1,
+          "fg": "#0a0a0a",
+          "bg": "#0a0a0a",
+          "required": 3
+        },
+        {
+          "selector": "div.x-wrap.x-contact \u003e div.x-form \u003e div.x-field \u003e label",
+          "text": "Name",
+          "ratio": 1.17,
+          "fg": "#f3ece1",
+          "bg": "#ffffff",
+          "required": 4.5
+        },
+        {
+          "selector": "div.x-wrap.x-contact \u003e div.x-form \u003e div.x-field.x-field--full \u003e label",
+          "text": "Shoot type",
+          "ratio": 1.17,
+          "fg": "#f3ece1",
+          "bg": "#ffffff",
+          "required": 4.5
+        },
+        {
+          "selector": "#fMsg",
+          "text": "Opens WhatsApp with your details filled ",
+          "ratio": 1.17,
+          "fg": "#f3ece1",
+          "bg": "#ffffff",
+          "required": 4.5
+        }
+      ]
+    }
+  ]
+}
